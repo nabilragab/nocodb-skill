@@ -1,0 +1,11 @@
+{
+  "name": "nocodb",
+  "displayName": "NocoDB",
+  "version": "0.1.0",
+  "description": "Work with a self-hosted or cloud NocoDB through its built-in MCP server: records, schema, views, comments, automations and interfaces, with a private-network bridge and safety rules.",
+  "author": { "name": "nabilragab", "url": "https://github.com/nabilragab" },
+  "homepage": "https://github.com/nabilragab/nocodb-skill",
+  "repository": "https://github.com/nabilragab/nocodb-skill",
+  "license": "MIT",
+  "keywords": ["nocodb", "mcp", "database", "airtable-alternative", "skill"]
+}

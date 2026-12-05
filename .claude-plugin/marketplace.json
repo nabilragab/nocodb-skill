@@ -1,0 +1,6 @@
+{
+  "name": "nocodb-skill",
+  "description": "An unofficial NocoDB skill for Claude Code and Codex, built on NocoDB's own MCP server.",
+  "owner": { "name": "nabilragab", "url": "https://github.com/nabilragab" },
+  "plugins": [{ "name": "nocodb", "source": "./", "description": "Work with NocoDB through its built-in MCP server." }]
+}
